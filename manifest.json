@@ -1,1 +1,12 @@
-
+{
+  "name": "ASTRAL PIPE",
+  "short_name": "AstralPipe",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#090514",
+  "theme_color": "#1e0a4a",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
